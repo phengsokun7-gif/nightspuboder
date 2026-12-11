@@ -159,7 +159,7 @@ let shopSettings = loadStorageJson('nightpub_settings', {
     shopSubtitle: 'ម្ហូបក្លែមពិសេស & ភេសជ្ជៈត្រជាក់ៗ (17:00 - 03:00)',
     announcement: 'ប្រូម៉ូសិនពិសេស! កម្ម៉ង់ស្រាបៀរ ១ថાવ ថែមជូនសណ្តែកដីលីង ១ចានភ្លាមៗ!',
     exchangeRate: 4100,
-    adminPin: '1234'
+    adminPin: 'Pnsk93'
 });
 let orderHistory = loadStorageJson('nightpub_orders', []);
 
