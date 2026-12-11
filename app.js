@@ -3,7 +3,7 @@
 // =====================================================================
 const TELEGRAM_CONFIG = {
   botToken: '9217942580:AAH7vHf44Mof_Yxl4XQOkY0C0Eo6RyMhKks',
-  chatId: '5535185477',
+  chatId: '-5535185477',
   enabled: true // false = បិទការផ្ញើទៅ Telegram
 };
 
