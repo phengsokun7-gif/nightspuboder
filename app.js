@@ -2,9 +2,9 @@
 // ⚙️ TELEGRAM SETTINGS — បំពេញនៅទីនេះ (FILL IN HERE)
 // =====================================================================
 const TELEGRAM_CONFIG = {
-    botToken: 'PASTE_BOT_TOKEN_HERE',   // ឧ. '7123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw' (ពី @BotFather)
-    chatId: 'PASTE_GROUP_CHAT_ID_HERE', // ឧ. '-1001234567890' (Group ID) ឬ '987654321'
-    enabled: true                       // false = បិទការផ្ញើទៅ Telegram
+    botToken: '9217942580:AAH7vHf44Mof_Yxl4XQOkY0C0Eo6RyMhKks',   // ឧ. '7123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw' (ពី @BotFather)
+    chatId: '-5535185477', // ឧ. '-1001234567890' (Group ID) ឬ '987654321'
+    enabled: false                     // false = បិទការផ្ញើទៅ Telegram
 };
 
 // ==========================================
