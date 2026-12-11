@@ -22,12 +22,12 @@ const CATEGORIES = [
 const DEFAULT_MENU = [
     {
         id: 'm1',
-        nameKm: 'ងាវលวกអំបិលម្ទេស',
+        nameKm: 'ងាវលាយអំបិលម្ទេស',
         nameEn: 'Steamed Cockles with Chili Salt',
         category: 'snacks',
         price: 4.50,
         image: 'https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=600&q=80',
-        desc: 'ងាវស្រស់ៗលวกជាមួយគល់ស្លឹកគ្រៃ ជ្រលក់ទឹកត្រីកោះកុងរសជាតិដើម',
+        desc: 'ងាវស្រស់ៗជាមួយគល់ស្លឹកគ្រៃ ជ្រលក់ទឹកត្រីកោះកុងរសជាតិដើម',
         available: true
     },
     {
