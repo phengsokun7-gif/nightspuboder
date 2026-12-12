@@ -82,7 +82,7 @@ const DEFAULT_MENU = [
     },
     {
         id: 'm7',
-        nameKm: 'ស្រាបៀរថៃហ្គ័រ (១ ថાવ / ៣ លីត្រ)',
+        nameKm: 'ស្រាបៀរថៃហ្គ័រ (១ / ៣ លីត្រ)',
         nameEn: 'Tiger Beer Tower (3L)',
         category: 'beer',
         price: 12.00,
