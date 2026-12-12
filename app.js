@@ -87,7 +87,7 @@ const DEFAULT_MENU = [
         category: 'beer',
         price: 12.00,
         image: 'https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=600&q=80',
-        desc: 'ស្រាបៀរថៃហ្គ័រត្រជាក់ចិត្ត ១ថાવ សម្រាប់ជួបជុំមិត្តភក្តិ',
+        desc: 'ស្រាបៀរថៃហ្គ័រត្រជាក់ចិត្ត ១សម្រាប់ជួបជុំមិត្តភក្តិ',
         available: true
     },
     {
